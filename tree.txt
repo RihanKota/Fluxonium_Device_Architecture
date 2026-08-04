@@ -1,0 +1,42 @@
+Fluxonium Device Architecture/
+│
+├── README.md
+│
+├── Resources/
+│   ├── Notebooks/
+│   │   ├── 1_Basic_Fluxonium_Circuit_Components.ipynb
+│   │   ├── 2_Intro_to_Fluxonium_Qubit.ipynb
+│   │   ├── 3_Physical_Architecture.ipynb
+│   │   └── 4_Circuit_Hamiltonian.ipynb
+|   |   |___5_comparision_with_other_qubits.ipynb
+│   │
+│   ├── Pdf
+│   └── PPT
+││
+├── src/
+│   ├── constants.py
+│   ├── fluxonium.py
+│   ├── hamiltonian.py
+│   ├── operators.py
+│   ├── plotting.py
+│   ├── noise.py
+│   ├── coherence.py
+│   ├── materials.py
+│   └── utils.py
+│
+├── scripts/
+│   ├── architecture_demo.py
+│   ├── plot_potential.py
+│   ├── energy_spectrum.py
+│   ├── flux_sweep.py
+│   ├── parameter_scan.py
+│   ├── coherence_analysis.py
+│   └── generate_all_figures.py
+│
+├── results/
+│   ├── figures/
+│   ├── csv/
+│   ├── tables/
+│   └── reports/
+│
+└── tests/
